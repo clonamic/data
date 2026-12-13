@@ -1,0 +1,15 @@
+{
+  "name": "clonamic-data",
+  "version": "2.1.0",
+  "description": "Dataset and Hugging Face workflow guidance: proportional pre-flight, streaming, validation, private publishing.",
+  "author": {
+    "name": "Clonamic"
+  },
+  "repository": "https://github.com/clonamic/data",
+  "license": "MIT",
+  "keywords": [
+    "datasets",
+    "hugging-face",
+    "training-data"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "clonamic-data",
+  "owner": {
+    "name": "Clonamic"
+  },
+  "plugins": [
+    {
+      "name": "clonamic-data",
+      "source": "./",
+      "version": "2.1.0",
+      "description": "Dataset and Hugging Face workflow guidance: proportional pre-flight, streaming, validation, private publishing."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "clonamic-data",
+  "interface": {
+    "displayName": "Clonamic Data"
+  },
+  "plugins": [
+    {
+      "name": "clonamic-data",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data"
+    }
+  ]
+}
